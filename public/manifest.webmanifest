@@ -1,0 +1,19 @@
+{
+  "name": "SERVICE CENTRALE",
+  "short_name": "Service Centrale",
+  "description": "Bibliotecă tehnică pentru centrale termice",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#111d30",
+  "lang": "ro",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
